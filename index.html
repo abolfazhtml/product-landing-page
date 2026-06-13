@@ -20,8 +20,8 @@
 
         <div class="primary-text-color">
           <ul class="display-flex">
-            <li><a href="">ABOUT</a></li>
-            <li><a href="">PRODUCTS</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#products">PRODUCTS</a></li>
             <li><a href="">CONTACT</a></li>
           </ul>
         </div>
@@ -47,7 +47,7 @@
       </div>
     </section>
     <!--ABOUT SECTION  -->
-    <section class="about-section wrapper-70 container">
+    <section id="about" class="about-section wrapper-70 container">
       <div class="primary-text-color wrapper-70 display-flex">
         <h2>why we made Recess</h2>
         <p>
@@ -76,9 +76,11 @@
     </section>
 
     <!--PRODUCTS SECTION-->
-    <section class="products-section secondary-background-color container ">
-      <div class="wrapper-80 primary-text-color display-flex">
-
+    <section
+      id="products"
+      class="products-section secondary-background-color container"
+    >
+      <div class="wrapper-80 primary-text-color">
         <div class="tittle-container display-flex">
           <h2>Recess Zero Proof</h2>
           <p>
@@ -86,17 +88,86 @@
             favorite cocktails without the consequences
           </p>
         </div>
-        
-        <div>
-            <div class="card"></div>
-            <div class="card"></div>
-            <div class="card"></div>
-            <div class="card"></div>
+
+        <div class="cards-container display-flex">
+          <div class="card">
+            <img src="./images/cosmo-product.png" alt="" />
+
+            <div class="cosmo-container display-flex card-content-container">
+              <div class="card-hover-text">
+                <p>
+                  Sip into sophistication with our Cosmo Mocktail—tangy
+                  cranberry meets zesty lime, all shaken up for a chic,
+                  alcohol-free twist!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/mojito-product.png" alt="" />
+            <div class="mojito-container display-flex card-content-container">
+              <div class="card-hover-text">
+                <p>
+                  Cool and minty with a burst of lime, our Mojito Mocktail is
+                  the ultimate refreshing escape, no rum required!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/spritz - product.png" alt="" />
+            <div class="display-flex spritz-container card-content-container">
+              <div class="card-hover-text">
+                <p>
+                  Effervescent and elegant, our Spritz Mocktail blends bubbly
+                  with vibrant citrus for a refreshing toast to any occasion!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/margarita - product.png" alt="" />
+            <div
+              class="display-flex margarita-container card-content-container"
+            >
+              <div class="card-hover-text">
+                <p>
+                  Refreshingly zesty with a splash of lime and a hint of
+                  salt—this mocktail captures the spirit of summer in every sip!
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
-
-
       </div>
-    
     </section>
+
+    <!-- contact section -->
+    <section class="contact-section container">
+      <div class="wrapper-70">
+        <h2 class="primary-text-color">GET IN TOUCH WITH US!</h2>
+    <div class="display-flex">
+        <div class="form-container display-flex flex-50">
+            <form class="flex-60" action="">
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email">
+                <textarea name="textarea" id="textarea" placeholder="Message"></textarea>
+            </form>
+        </div>
+        <div class="contact-image-container flex-50">
+            <div class="gallery-container dispaly-flex"> 
+                <div class="gallery-image-box"></div>
+            </div>
+        </div>
+    </div>  
+    
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="tertiary-background-color wrapper-80"></footer>
   </body>
 </html>
